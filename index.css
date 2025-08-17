@@ -1,4 +1,83 @@
-.header {
-  height: 300px;
-  background-color: lightblue;
+html,
+body {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.restro-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.restro-header ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+}
+
+.restro-header ul li {
+  margin: 0 10px 0 10px;
+  cursor: pointer;
+}
+
+.restro-header ul li:hover {
+  text-decoration: underline;
+}
+
+.navlinks {
+  margin: 65px 47px 0 0;
+}
+
+.header-text-content {
+  margin: 70px 47px 0 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(138, 220, 138);
+}
+
+.restro-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.restro-cards {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.restro-search {
+  margin: 0 0 17px 51px;
+}
+
+.restro-search input {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+}
+
+.restro-card {
+  width: 400px;
+  padding: 5px;
+}
+
+.restro-card:hover {
+  cursor: pointer;
+  border: 2px solid #ccc;
+}
+
+.restro-search button {
+  margin: 10px 0 0 10px;
+  height: 34px;
 }

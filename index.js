@@ -1,18 +1,22 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import RestroHeader from "./src/RestroHeader/restroheader";
+import RestroContainer from "./src/RestroContainer/restrocontainer";
 
-const Header = () => {
+const Footer = () => {
   return (
     <>
-      <div className="header"></div>
+      <div className="footer common">This is the Footer component.</div>
     </>
   );
 };
 
 const App = () => {
   return (
-    <div>
-      <Header />
+    <div className="container">
+      <RestroHeader />
+      <RestroContainer />
+      {/* <Footer /> */}
     </div>
   );
 };
